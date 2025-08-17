@@ -1,0 +1,48 @@
+.navbar{
+   background-color: rgb(240, 121, 121);
+}
+.hero{
+    background-color: rgb(240, 121, 121);
+   
+}
+.custome img{
+   transform: rotate(35deg);
+   margin-left: 750px;
+   margin-top:5rem ;
+   overflow: hidden;
+}
+
+.feature-box i{
+   color: rgb(240, 121, 121);
+   margin-left: 9rem; 
+}
+
+.carousel{
+   height: 120vh;
+   width: 100%;
+   background-color:rgb(240, 121, 121);
+}
+.carousel-item img{
+   height: 100px;
+   width: 100px;
+   border-radius: 50%;
+}
+.icons  img{
+ padding: 30px;
+ margin-top: 4rem;
+}
+.head h1{
+   padding: 80px;
+   font-weight: bolder;
+
+}
+.head p{
+   margin-bottom: 4rem;
+}
+.cards{
+  margin-left: 3rem;
+  gap: 100px;
+}
+.card-body{
+   height: 50vh;
+}
